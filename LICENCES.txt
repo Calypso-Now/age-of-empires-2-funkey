@@ -1,0 +1,31 @@
+Age of Empires II for FunKey S and RG Nano: licenses and credits
+================================================================
+Nothing of "Age of Empires II: The Age of Kings" is included: no pictures, sounds, maps, tables, fonts or texts.
+They belong to Microsoft and are read from the player's own CD.
+
+The program as a whole is given out under the GNU General Public License, version 2 or later (licenses/GPL-2.txt), because
+the FunKey menu in it is; "prepare", which also holds an LGPL-3 library, under version 3 (licenses/GPL-3.txt).
+The complete source with all changes and how to build it is published beside this package:
+Age-of-Empires-II-FunKey-source.tar.xz
+
+The parts keep their own licenses:
+  OpenAoK, the engine (github.com/Zaydme/openaok, commit 3dc1c63e)    MIT             licenses/OpenAoK-MIT.txt
+     Copyright (c) 2026 Zaydme8 and the OpenAoK contributors; the changes for 240x240 too
+  Indeo Video 5 decoder, after FFmpeg's, (c) 2009-2011 M. Poliakovski  LGPL 2.1+       licenses/LGPL-2.1.txt
+  EnTT                                                                 MIT             licenses/EnTT-MIT.txt
+  JSON for Modern C++, (c) Niels Lohmann                               MIT             licenses/MIT-parts.txt
+  minimp3                                                              CC0 1.0 (public domain)
+  stb_image, stb_truetype, stb_vorbis, (c) Sean Barrett                MIT or public domain
+  dr_flac, (c) David Reid                                              MIT-0 or public domain
+  SDL 2.30.9, (c) Sam Lantinga                                         zlib            licenses/SDL2-zlib.txt
+  FreeType 2.13.3                                                      FreeType License licenses/FreeType-FTL.txt
+     Portions of this software are copyright (c) 2024 The FreeType Project (www.freetype.org). All rights reserved.
+  tinyalsa, (c) 2011 The Android Open Source Project                   BSD             licenses/tinyalsa-BSD.txt
+  FunKey menu, music and FPS pages (fk_menu, fk_advanced, fk_music)    GPL 2+          licenses/GPL-2.txt
+  Open Sans Bold, (c) Google                                           Apache 2.0      licenses/Apache-2.0.txt
+In "prepare", the program of the first start:
+  genieutils                                                           LGPL 3          licenses/LGPL-3.txt, GPL-3.txt
+  miniz; pcrio, (c) 2012 Armin Preiml; zstr, (c) 2015 Matei David      Unlicense; BSD; MIT   licenses/pcrio.txt, zstr-MIT.txt
+  libmspack, (c) 2003-2019 Stuart Caie                                 LGPL 2.1        licenses/LGPL-2.1.txt
+Thanks to the openage project for its notes on the game's file formats.
+The icon and the menu picture were drawn for this port.
